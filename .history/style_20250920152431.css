@@ -1,0 +1,122 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#img-div{
+    height: 35px;
+    width: 35px;
+}
+#navber{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 91px;
+    padding: 10px 310px;
+    background-color: #EEEDE7;
+}
+#img-div{
+    width: 35px;
+    height: 35px;
+    border: 1px solid red;
+}
+#nav-items ul{
+    display: flex;
+    gap: 15px;
+}
+#nav-items ul li{
+    list-style: none;
+}
+#nav-items ul li a{
+    text-decoration: none;
+    color: black;
+}
+#nav-left{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    
+}
+#nev-text{
+    font-size: 30px;
+    color: #503217;
+}
+#nav-right{
+    display: flex;
+    gap: 10px;
+}
+#banner{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #E8E6DE;
+}
+#banner-img-div{
+    height: 716px;
+    width: 667px;
+}
+#banner-img-div img{
+height: 100%;
+width: 100%;
+}
+#banner-heading{
+    font-size: 80px;
+}
+#banner-pra{
+    font-size: 18px;
+    color: #503217;
+    margin-top: 20px;
+}
+#btn-div{
+    margin-top:20px;
+}
+#btn-div button{
+    padding: 5px 10px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    background: #503217;
+    color: white;
+    gap: 5px;
+}
+#btn-div button img{
+    width: 24px;
+    height: 24px;
+    color: #503217;
+}
+#banner-bg img{
+    width: 312px;
+    height: 324px;
+}
+#banner-bg{
+    position: relative;
+    top: -250px;
+    left: 20px;
+    transform: rotate(5deg);
+}
+
+
+
+
+
+
+
+#category-sectio{
+    display: flex;
+    background-color: #EEEDE7;
+    
+    
+}
+#categories-container{
+   
+}
+
+    
+#section-titel{
+    text-align: center;
+    color: #503217;
+    font-size: 72px;
+    
+
+    
+}

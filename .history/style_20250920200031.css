@@ -1,0 +1,256 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#img-div{
+    height: 35px;
+    width: 35px;
+}
+#navber{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 91px;
+    padding: 10px 310px;
+    background-color: #EEEDE7;
+}
+#img-div{
+    width: 35px;
+    height: 35px;
+    border: 1px solid red;
+}
+#nav-items ul{
+    display: flex;
+    gap: 15px;
+}
+#nav-items ul li{
+    list-style: none;
+}
+#nav-items ul li a{
+    text-decoration: none;
+    color: black;
+}
+#nav-left{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    
+}
+#nev-text{
+    font-size: 30px;
+    color: #503217;
+}
+#nav-right{
+    display: flex;
+    gap: 10px;
+}
+#banner{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #E8E6DE;
+}
+#banner-img-div{
+    height: 716px;
+    width: 667px;
+}
+#banner-img-div img{
+height: 100%;
+width: 100%;
+}
+#banner-heading{
+    font-size: 80px;
+}
+#banner-pra{
+    font-size: 18px;
+    color: #503217;
+    margin-top: 20px;
+}
+#btn-div{
+    margin-top:20px;
+}
+#btn-div button{
+    padding: 5px 10px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    background: #503217;
+    color: white;
+    gap: 5px;
+}
+#btn-div button img{
+    width: 24px;
+    height: 24px;
+    color: #503217;
+}
+#banner-bg img{
+    width: 312px;
+    height: 324px;
+}
+#banner-bg{
+    position: relative;
+    top: -250px;
+    left: 20px;
+    transform: rotate(5deg);
+}
+
+
+
+#categories{
+     padding: 70px 0;
+    background: #EEEDE7;
+}
+#section-titel{
+    text-align: center;
+    font-size: 48px;
+    font-weight: 500;
+    color: #503217;
+    margin-bottom: 50px;
+}
+#category-grid{
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 30px;
+    margin-bottom: 60px;
+}
+#category-item{
+    text-align: center;
+    padding: 30px 20px;
+    background: transparent;
+    border: 1px solid #8F7D6A1A;
+    border-radius: 12px;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+#category-item h3{
+    font-size: 18px;
+    font-weight: 600;
+    color: #503217;
+    margin-bottom: 5px;
+}
+#category-item p{
+    font-size: 12px;
+    color: #999;
+}
+#feature-cards{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+#feature-card{
+    background-color: #F2F2F2;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    position: relative;
+}
+#feature-card .left-section{
+    flex: 1;
+}
+#feature-card .badge {
+    background-color: #e67e22;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+#feature-card .title {
+    font-size: 23px;
+    font-weight: 500;
+    color: #333;
+    line-height: 1.2;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+#feature-card .shop-button{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #8F7D6A;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    border-bottom: 3px solid #8F7D6A;
+}
+#feature-card .shop-icon{
+     width: 16px;
+    height: 16px;
+    border: 1.5px solid #8F7D6A;
+    border-radius: 2px;
+    position: relative;
+}
+#feature-card .shop-icon::before{
+    content: '';
+    position: absolute;
+    top: -4px;
+    left: 3px;
+    width: 6px;
+    height: 3px;
+    border: 1.5px solid #8F7D6A;
+    border-bottom: none;
+    border-radius: 2px 2px 0 0;
+}
+#feature-card .right-section{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 15px;
+    height: 100%;
+    position: relative;
+    top: -20px;
+}
+#feature-card .card-banner img{
+    height: 150px;
+}
+#products {
+    padding: 70px 0;
+    background: #EEEDE7;
+}
+#product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+}
+#product-card {
+    border-radius: 12px;
+    padding: 20px;
+    position: relative;
+}
+#discount-badge {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    background-color: #d87654;
+    color: white;
+    padding: 3px 6px;
+    border-radius: 16px;
+    font-size: 10px;
+    font-weight: 500;
+    z-index: 2;
+}
+#product-image-container{
+    background-color: #fff;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 0;
+}
+#product-title {
+    color: #503217 !important;
+    font-size: 24px !important;
+    font-weight: 500;
+    margin-top: 10px;
+}
+#
+
+
+
+
+
